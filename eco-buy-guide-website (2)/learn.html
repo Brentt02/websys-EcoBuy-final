@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn - EcoBuy Guide</title>
+  <meta name="description" content="Learn about sustainable living, eco-friendly practices, and how to make better environmental choices.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M7 20h10"></path>
+          <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+          <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+          <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+        </svg>
+        <span>EcoBuy Guide</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="learn.html" class="nav-link active">Learn</a>
+      </div>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="products.html" class="mobile-link">Products</a>
+      <a href="learn.html" class="mobile-link active">Learn</a>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1 class="page-title">Learn About Sustainable Living</h1>
+    <p class="page-subtitle">Educational resources to help you make eco-friendly choices</p>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active" onclick="switchTab('overview')">Overview</button>
+        <button class="tab" onclick="switchTab('videos')">Video Tutorials</button>
+        <button class="tab" onclick="switchTab('proscons')">Advantages & Disadvantages</button>
+        <button class="tab" onclick="switchTab('tutorials')">Recycling Tutorials</button>
+        <button class="tab" onclick="switchTab('tips')">Eco Tips</button>
+      </div>
+
+      <!-- Overview Tab -->
+      <div class="tab-content active" id="tab-overview">
+        <div class="info-box">
+          <h3>Why Sustainable Shopping Matters</h3>
+          <p>Every purchase we make has an environmental impact. By choosing eco-friendly products, we can reduce waste, conserve resources, and protect our planet for future generations.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="number">8M+</div>
+            <div class="label">Tons of plastic enter oceans yearly</div>
+          </div>
+          <div class="stat-card">
+            <div class="number">91%</div>
+            <div class="label">Of plastic is not recycled</div>
+          </div>
+          <div class="stat-card">
+            <div class="number">1M+</div>
+            <div class="label">Plastic bottles bought per minute</div>
+          </div>
+          <div class="stat-card">
+            <div class="number">500</div>
+            <div class="label">Years for plastic to decompose</div>
+          </div>
+        </div>
+
+        <h2 class="section-title">The 4 R's of Sustainability</h2>
+        <div class="features-grid" style="margin-top: 1.5rem;">
+          <div class="feature-card">
+            <div class="feature-icon" style="background: #fee2e2;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="15" y1="9" x2="9" y2="15"></line>
+                <line x1="9" y1="9" x2="15" y2="15"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Refuse</h3>
+            <p class="feature-description">Say no to single-use plastics, unnecessary packaging, and items you don't need.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" style="background: #fef3c7;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Reduce</h3>
+            <p class="feature-description">Minimize consumption by buying only what you need and choosing quality over quantity.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon" style="background: #dbeafe;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2">
+                <path d="M17 2l4 4-4 4"></path>
+                <path d="M3 11v-1a4 4 0 0 1 4-4h14"></path>
+                <path d="M7 22l-4-4 4-4"></path>
+                <path d="M21 13v1a4 4 0 0 1-4 4H3"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Reuse</h3>
+            <p class="feature-description">Give items a second life through repair, repurposing, or donation.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"></path>
+                <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"></path>
+                <path d="m14 16-3 3 3 3"></path>
+                <path d="M8.293 13.596 4.875 7.5l-2.583 4.5"></path>
+                <path d="M16.17 8.536 11.5 0 9.723 3.071"></path>
+                <path d="m6 12 3-3-3-3"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Recycle</h3>
+            <p class="feature-description">Properly sort and recycle materials to keep them out of landfills.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Video Tutorials Tab -->
+      <div class="tab-content" id="tab-videos">
+        <h2 class="section-title">Video Tutorials</h2>
+        <p class="section-subtitle">Watch and learn from these helpful sustainability guides</p>
+
+        <div class="videos-grid">
+          <div class="video-card">
+            <div class="video-thumbnail" onclick="playVideo(this, '6jQ7y_qQYUA')">
+              <img src="https://img.youtube.com/vi/6jQ7y_qQYUA/maxresdefault.jpg" alt="Recycling Basics">
+              <div class="play-button">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+              <span class="video-duration">8:42</span>
+              <span class="video-category">Beginner</span>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">Recycling 101: The Basics</h3>
+              <p class="video-description">Learn the fundamentals of recycling and how to properly sort your waste.</p>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <div class="video-thumbnail" onclick="playVideo(this, 'nxTzuasQLFo')">
+              <img src="https://img.youtube.com/vi/nxTzuasQLFo/maxresdefault.jpg" alt="Composting at Home">
+              <div class="play-button">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+              <span class="video-duration">12:15</span>
+              <span class="video-category">Intermediate</span>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">How to Compost at Home</h3>
+              <p class="video-description">A complete guide to starting your own compost bin and reducing food waste.</p>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <div class="video-thumbnail" onclick="playVideo(this, '5xAhDUSXR0U')">
+              <img src="https://img.youtube.com/vi/5xAhDUSXR0U/maxresdefault.jpg" alt="Zero Waste Shopping">
+              <div class="play-button">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+              <span class="video-duration">10:30</span>
+              <span class="video-category">Lifestyle</span>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">Zero Waste Shopping Tips</h3>
+              <p class="video-description">Practical tips for reducing packaging waste when shopping.</p>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <div class="video-thumbnail" onclick="playVideo(this, '74pGhEq_fPs')">
+              <img src="https://img.youtube.com/vi/74pGhEq_fPs/maxresdefault.jpg" alt="DIY Eco Cleaning">
+              <div class="play-button">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </div>
+              <span class="video-duration">7:22</span>
+              <span class="video-category">DIY</span>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">DIY Eco-Friendly Cleaning Products</h3>
+              <p class="video-description">Make your own natural cleaning products with simple ingredients.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Advantages & Disadvantages Tab -->
+      <div class="tab-content" id="tab-proscons">
+        <h2 class="section-title">Advantages & Disadvantages</h2>
+        <p class="section-subtitle">Understanding the full picture of eco-friendly living</p>
+
+        <div class="pros-cons-grid">
+          <div class="pros-card">
+            <h3 class="pros-cons-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              Advantages
+            </h3>
+            <ul class="pros-cons-list">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <div>
+                  <h4>Environmental Protection</h4>
+                  <p>Reduces pollution, conserves natural resources, and protects ecosystems and wildlife.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <div>
+                  <h4>Long-term Cost Savings</h4>
+                  <p>Reusable products save money over time compared to disposable alternatives.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <div>
+                  <h4>Health Benefits</h4>
+                  <p>Eco-friendly products often contain fewer harmful chemicals and toxins.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <div>
+                  <h4>Support Ethical Businesses</h4>
+                  <p>Your purchases support companies committed to sustainable practices.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <div>
+                  <h4>Better Quality Products</h4>
+                  <p>Sustainable products are often made with higher quality materials that last longer.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cons-card">
+            <h3 class="pros-cons-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              Challenges
+            </h3>
+            <ul class="pros-cons-list">
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <div>
+                  <h4>Higher Initial Cost</h4>
+                  <p>Eco-friendly products often have a higher upfront price than conventional alternatives.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <div>
+                  <h4>Limited Availability</h4>
+                  <p>Some sustainable products may not be readily available in all areas or stores.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <div>
+                  <h4>Greenwashing Concerns</h4>
+                  <p>Some products marketed as "eco-friendly" may not be as sustainable as claimed.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <div>
+                  <h4>Lifestyle Adjustments</h4>
+                  <p>Switching to sustainable living may require changes in habits and routines.</p>
+                </div>
+              </li>
+              <li>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+                <div>
+                  <h4>Research Required</h4>
+                  <p>Finding truly sustainable products requires time to research and verify claims.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recycling Tutorials Tab -->
+      <div class="tab-content" id="tab-tutorials">
+        <h2 class="section-title">Recycling Tutorials</h2>
+        <p class="section-subtitle">Step-by-step guides to properly recycle different materials</p>
+
+        <div class="tutorials-grid">
+          <article class="tutorial-card">
+            <div class="tutorial-image">
+              <img src="https://images.unsplash.com/photo-1604187351574-c75ca79f5807?w=400&h=250&fit=crop" alt="Plastic recycling">
+            </div>
+            <div class="tutorial-content">
+              <span class="tutorial-tag">Plastic</span>
+              <h3 class="tutorial-title">How to Recycle Plastic</h3>
+              <p class="tutorial-excerpt">Learn about different plastic types, what can be recycled, and how to prepare plastics for recycling.</p>
+              <button class="btn btn-secondary tutorial-btn" onclick="openTutorial('plastic')">Read Tutorial</button>
+            </div>
+          </article>
+
+          <article class="tutorial-card">
+            <div class="tutorial-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyVD70LfL3N9WPVO_R74enGAXOP-U_KDrM7w&s" alt="Paper recycling">
+            </div>
+            <div class="tutorial-content">
+              <span class="tutorial-tag">Paper</span>
+              <h3 class="tutorial-title">How to Recycle Paper</h3>
+              <p class="tutorial-excerpt">Discover which paper products can be recycled and how to properly prepare them.</p>
+              <button class="btn btn-secondary tutorial-btn" onclick="openTutorial('paper')">Read Tutorial</button>
+            </div>
+          </article>
+
+          <article class="tutorial-card">
+            <div class="tutorial-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW4SO7AQlpVqoh2pKqqx8YiAik86OXxSG36w&s" alt="Glass recycling">
+            </div>
+            <div class="tutorial-content">
+              <span class="tutorial-tag">Glass</span>
+              <h3 class="tutorial-title">How to Recycle Glass</h3>
+              <p class="tutorial-excerpt">Everything you need to know about recycling glass bottles, jars, and containers.</p>
+              <button class="btn btn-secondary tutorial-btn" onclick="openTutorial('glass')">Read Tutorial</button>
+            </div>
+          </article>
+
+          <article class="tutorial-card">
+            <div class="tutorial-image">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=250&fit=crop" alt="Electronics recycling">
+            </div>
+            <div class="tutorial-content">
+              <span class="tutorial-tag">Electronics</span>
+              <h3 class="tutorial-title">How to Recycle Electronics</h3>
+              <p class="tutorial-excerpt">Safe disposal and recycling options for old phones, computers, and electronic devices.</p>
+              <button class="btn btn-secondary tutorial-btn" onclick="openTutorial('electronics')">Read Tutorial</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Eco Tips Tab -->
+      <div class="tab-content" id="tab-tips">
+        <h2 class="section-title">Eco-Friendly Tips</h2>
+        <p class="section-subtitle">Simple changes that make a big difference</p>
+
+        <div class="tips-grid">
+          <div class="tip-card">
+            <div class="tip-icon">&#128701;</div>
+            <div class="tip-content">
+              <h4>Bring Reusable Bags</h4>
+              <p>Keep reusable bags in your car or by the door so you never forget them when shopping.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#128167;</div>
+            <div class="tip-content">
+              <h4>Fix Leaky Faucets</h4>
+              <p>A dripping faucet can waste thousands of gallons of water per year.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#128161;</div>
+            <div class="tip-content">
+              <h4>Switch to LED Bulbs</h4>
+              <p>LED bulbs use 75% less energy and last 25 times longer than incandescent bulbs.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#127793;</div>
+            <div class="tip-content">
+              <h4>Start Composting</h4>
+              <p>Composting food scraps reduces landfill waste and creates nutrient-rich soil.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#128663;</div>
+            <div class="tip-content">
+              <h4>Combine Errands</h4>
+              <p>Plan your trips to reduce driving and save fuel by combining multiple errands.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#127850;</div>
+            <div class="tip-content">
+              <h4>Eat Less Meat</h4>
+              <p>Try Meatless Mondays - reducing meat consumption significantly lowers your carbon footprint.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#128166;</div>
+            <div class="tip-content">
+              <h4>Shorter Showers</h4>
+              <p>Reducing shower time by just 2 minutes can save up to 10 gallons of water.</p>
+            </div>
+          </div>
+
+          <div class="tip-card">
+            <div class="tip-icon">&#128230;</div>
+            <div class="tip-content">
+              <h4>Buy in Bulk</h4>
+              <p>Purchasing in bulk reduces packaging waste and often saves money too.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Tutorial Modal -->
+  <div class="modal-overlay" id="tutorialModal" onclick="closeTutorialOnOverlay(event)">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitle">Tutorial</h2>
+        <button class="modal-close" onclick="closeTutorial()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalContent">
+        <!-- Tutorial content will be inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <svg class="footer-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 20h10"></path>
+              <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+              <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+              <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+            </svg>
+            <span>EcoBuy Guide</span>
+          </a>
+          <p class="footer-tagline">Making sustainable shopping accessible for everyone.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="learn.html">Learn</a>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <a href="#" onclick="switchTab('tutorials'); return false;">Tutorials</a>
+          <a href="#" onclick="switchTab('videos'); return false;">Videos</a>
+          <a href="#" onclick="switchTab('tips'); return false;">Eco Tips</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 EcoBuy Guide. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Tutorial content
+    const tutorials = {
+      plastic: {
+        title: "How to Recycle Plastic",
+        content: `
+          <h3>Understanding Plastic Types</h3>
+          <p>Plastics are categorized by numbers 1-7, usually found inside the recycling symbol on the product. Not all plastics are created equal when it comes to recycling.</p>
+          
+          <h3>Commonly Recyclable Plastics</h3>
+          <ul>
+            <li><strong>#1 PET/PETE</strong> - Water bottles, soda bottles, food jars. Widely recyclable.</li>
+            <li><strong>#2 HDPE</strong> - Milk jugs, detergent bottles, shampoo bottles. Widely recyclable.</li>
+            <li><strong>#5 PP</strong> - Yogurt containers, medicine bottles. Increasingly accepted.</li>
+          </ul>
+          
+          <h3>Usually NOT Recyclable</h3>
+          <ul>
+            <li><strong>#3 PVC</strong> - Pipes, window frames</li>
+            <li><strong>#4 LDPE</strong> - Plastic bags, squeeze bottles</li>
+            <li><strong>#6 PS</strong> - Styrofoam, disposable cups</li>
+            <li><strong>#7 Other</strong> - Mixed plastics</li>
+          </ul>
+          
+          <h3>Step-by-Step Guide</h3>
+          <ol>
+            <li><strong>Check the number</strong> - Look for the recycling symbol and number on the bottom of the container.</li>
+            <li><strong>Empty and rinse</strong> - Remove all food residue. A quick rinse is enough; it doesn't need to be spotless.</li>
+            <li><strong>Remove caps and lids</strong> - Some facilities accept caps, others don't. Check with your local recycler.</li>
+            <li><strong>Remove labels if required</strong> - Paper labels are usually okay, but check local guidelines.</li>
+            <li><strong>Don't bag recyclables</strong> - Place items loose in your recycling bin unless your program specifies otherwise.</li>
+          </ol>
+          
+          <div class="tip-box">
+            <h4>Pro Tip</h4>
+            <p>When in doubt, leave it out! Contamination from non-recyclable items can cause entire batches of recycling to be sent to landfill. Check your local recycling guidelines.</p>
+          </div>
+        `
+      },
+      paper: {
+        title: "How to Recycle Paper",
+        content: `
+          <h3>What Paper Can Be Recycled?</h3>
+          <p>Most paper products can be recycled, but there are some exceptions based on contamination and coating.</p>
+          
+          <h3>Recyclable Paper Products</h3>
+          <ul>
+            <li>Newspapers and magazines</li>
+            <li>Office paper and junk mail</li>
+            <li>Cardboard boxes (flattened)</li>
+            <li>Paper bags</li>
+            <li>Phone books and catalogs</li>
+            <li>Paperback books</li>
+            <li>Egg cartons (paper type)</li>
+          </ul>
+          
+          <h3>NOT Recyclable</h3>
+          <ul>
+            <li>Paper towels and napkins (composting is better)</li>
+            <li>Wax-coated paper</li>
+            <li>Paper contaminated with food or grease</li>
+            <li>Laminated paper</li>
+            <li>Receipts (thermal paper)</li>
+            <li>Sticky notes (some facilities accept them)</li>
+          </ul>
+          
+          <h3>Step-by-Step Guide</h3>
+          <ol>
+            <li><strong>Keep it clean and dry</strong> - Wet or soiled paper cannot be recycled.</li>
+            <li><strong>Remove plastic windows</strong> - Take plastic windows out of envelopes.</li>
+            <li><strong>Flatten cardboard boxes</strong> - This saves space and makes processing easier.</li>
+            <li><strong>Remove bindings</strong> - Take spiral bindings off notebooks; staples are usually okay.</li>
+            <li><strong>Shredded paper</strong> - Place in a paper bag or it may be too small to process.</li>
+          </ol>
+          
+          <div class="tip-box">
+            <h4>Pro Tip</h4>
+            <p>The "scrunch test" helps identify recyclable paper: if you can scrunch it into a ball and it stays scrunched, it's likely recyclable. Wax or plastic-coated paper will spring back.</p>
+          </div>
+        `
+      },
+      glass: {
+        title: "How to Recycle Glass",
+        content: `
+          <h3>Why Recycle Glass?</h3>
+          <p>Glass is 100% recyclable and can be recycled endlessly without losing quality or purity. Recycling glass saves energy and raw materials.</p>
+          
+          <h3>Recyclable Glass</h3>
+          <ul>
+            <li>Glass bottles (all colors)</li>
+            <li>Glass jars (food jars, mason jars)</li>
+            <li>Glass containers</li>
+          </ul>
+          
+          <h3>NOT Recyclable in Regular Glass Recycling</h3>
+          <ul>
+            <li>Window glass and mirrors (different melting point)</li>
+            <li>Light bulbs (special recycling needed)</li>
+            <li>Drinking glasses and pyrex (different glass type)</li>
+            <li>Ceramics and pottery</li>
+            <li>Crystal glass</li>
+          </ul>
+          
+          <h3>Step-by-Step Guide</h3>
+          <ol>
+            <li><strong>Empty the container</strong> - Pour out any remaining contents.</li>
+            <li><strong>Rinse lightly</strong> - A quick rinse removes residue. Doesn't need to be perfectly clean.</li>
+            <li><strong>Remove metal lids</strong> - Metal lids are usually recyclable separately.</li>
+            <li><strong>Keep labels on</strong> - Paper labels burn off during recycling.</li>
+            <li><strong>Don't break it</strong> - Broken glass is harder to sort and can be dangerous.</li>
+            <li><strong>Sort by color if required</strong> - Some programs require separating clear, green, and brown glass.</li>
+          </ol>
+          
+          <div class="tip-box">
+            <h4>Pro Tip</h4>
+            <p>If your curbside program doesn't accept glass, look for local drop-off locations. Many grocery stores and recycling centers have glass collection bins.</p>
+          </div>
+        `
+      },
+      electronics: {
+        title: "How to Recycle Electronics",
+        content: `
+          <h3>Why E-Waste Recycling Matters</h3>
+          <p>Electronics contain valuable materials like gold, silver, and copper, as well as hazardous substances that shouldn't go to landfills. Proper recycling recovers resources and prevents pollution.</p>
+          
+          <h3>Common E-Waste Items</h3>
+          <ul>
+            <li>Computers and laptops</li>
+            <li>Smartphones and tablets</li>
+            <li>TVs and monitors</li>
+            <li>Printers and scanners</li>
+            <li>Cameras and video equipment</li>
+            <li>Gaming consoles</li>
+            <li>Small appliances</li>
+            <li>Cables and chargers</li>
+          </ul>
+          
+          <h3>Before Recycling Electronics</h3>
+          <ol>
+            <li><strong>Back up your data</strong> - Save important files to a new device or cloud storage.</li>
+            <li><strong>Factory reset</strong> - Wipe all personal data from phones, tablets, and computers.</li>
+            <li><strong>Remove SIM cards and memory cards</strong> - Keep or destroy these separately.</li>
+            <li><strong>Sign out of accounts</strong> - Log out of all services and remove device from your accounts.</li>
+            <li><strong>Remove batteries if possible</strong> - Batteries often need separate recycling.</li>
+          </ol>
+          
+          <h3>Where to Recycle</h3>
+          <ul>
+            <li><strong>Manufacturer programs</strong> - Apple, Dell, HP, and others offer take-back programs.</li>
+            <li><strong>Retailer drop-offs</strong> - Best Buy, Staples, and other stores accept e-waste.</li>
+            <li><strong>Community e-waste events</strong> - Many cities hold periodic collection events.</li>
+            <li><strong>Certified e-waste recyclers</strong> - Look for e-Stewards or R2 certified facilities.</li>
+          </ul>
+          
+          <div class="tip-box">
+            <h4>Pro Tip</h4>
+            <p>Consider donating working electronics to schools, charities, or refurbishment programs. If the device still works, someone else might be able to use it!</p>
+          </div>
+        `
+      }
+    };
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('active');
+    }
+
+    function switchTab(tabName) {
+      // Update tab buttons
+      document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+      document.querySelector(`.tab[onclick="switchTab('${tabName}')"]`).classList.add('active');
+      
+      // Update tab content
+      document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+      document.getElementById(`tab-${tabName}`).classList.add('active');
+      
+      // Scroll to top of content
+      window.scrollTo({ top: 200, behavior: 'smooth' });
+    }
+
+    function playVideo(element, videoId) {
+      element.innerHTML = `<iframe src="https://www.youtube.com/embed/${videoId}?autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+    }
+
+    function openTutorial(tutorialType) {
+      const tutorial = tutorials[tutorialType];
+      document.getElementById('modalTitle').textContent = tutorial.title;
+      document.getElementById('modalContent').innerHTML = tutorial.content;
+      document.getElementById('tutorialModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeTutorial() {
+      document.getElementById('tutorialModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function closeTutorialOnOverlay(event) {
+      if (event.target === document.getElementById('tutorialModal')) {
+        closeTutorial();
+      }
+    }
+
+    // Close modal on escape key
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeTutorial();
+      }
+    });
+
+    // Check for hash in URL to open specific tab
+    if (window.location.hash) {
+      const hash = window.location.hash.substring(1);
+      if (['overview', 'videos', 'proscons', 'tutorials', 'tips'].includes(hash)) {
+        switchTab(hash);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoBuy Guide - Sustainable Shopping Community</title>
+  <meta name="description" content="Make eco-friendly purchasing decisions through community sharing. Discover sustainable products, compare eco ratings, and learn about responsible buying.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M7 20h10"></path>
+          <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+          <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+          <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+        </svg>
+        <span>EcoBuy Guide</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="learn.html" class="nav-link">Learn</a>
+      </div>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link active">Home</a>
+      <a href="products.html" class="mobile-link">Products</a>
+      <a href="learn.html" class="mobile-link">Learn</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Shop Sustainably,<br>Live Responsibly</h1>
+      <p class="hero-subtitle">Join our community of eco-conscious shoppers. Discover, compare, and share sustainable products that make a difference.</p>
+      
+      <form class="search-form" onsubmit="handleSearch(event)">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search eco-friendly products...">
+          <button type="submit" class="search-btn">Search</button>
+        </div>
+      </form>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">2,500+</span>
+          <span class="stat-label">Eco Products</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">15,000+</span>
+          <span class="stat-label">Community Members</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">50,000+</span>
+          <span class="stat-label">Reviews Shared</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Eco Products</h2>
+      <p class="section-subtitle">Discover top-rated sustainable products from our community</p>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=400&h=300&fit=crop" alt="Bamboo Toothbrush Set">
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-name">Bamboo Toothbrush Set</h3>
+              <div class="eco-badge">4.8</div>
+            </div>
+            <p class="product-description">100% biodegradable bamboo handles with charcoal-infused bristles.</p>
+            <a href="products.html" class="product-link">View Details</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=300&fit=crop" alt="Reusable Water Bottle">
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-name">Reusable Water Bottle</h3>
+              <div class="eco-badge">4.9</div>
+            </div>
+            <p class="product-description">Stainless steel, double-walled insulation, plastic-free.</p>
+            <a href="products.html" class="product-link">View Details</a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://www.amesfarm.com/cdn/shop/articles/what-are-beeswax-wraps-and-how-do-they-work-547042.jpg?v=1738283575" alt="Beeswax Food Wraps">
+          </div>
+          <div class="product-content">
+            <div class="product-header">
+              <h3 class="product-name">Beeswax Food Wraps</h3>
+              <div class="eco-badge">4.7</div>
+            </div>
+            <p class="product-description">Natural alternative to plastic wrap, reusable for up to a year.</p>
+            <a href="products.html" class="product-link">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="center-btn">
+        <a href="products.html" class="btn btn-primary">Browse All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Choose EcoBuy Guide?</h2>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Community Driven</h3>
+          <p class="feature-description">Real reviews from real people who care about the environment.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Verified Eco Ratings</h3>
+          <p class="feature-description">Our scoring system evaluates sustainability, ethics, and impact.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Learn & Grow</h3>
+          <p class="feature-description">Educational resources to help you make informed decisions.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">Compare Products</h3>
+          <p class="feature-description">Side-by-side comparisons to find the most sustainable option.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="cta-title">Ready to Make a Difference?</h2>
+      <p class="cta-subtitle">Join thousands of eco-conscious shoppers and start your sustainable journey today.</p>
+      <div class="cta-buttons">
+        <a href="products.html" class="btn btn-white">Explore Products</a>
+        <a href="learn.html" class="btn btn-outline-white">Start Learning</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <svg class="footer-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M7 20h10"></path>
+              <path d="M10 20c5.5-2.5.8-6.4 3-10"></path>
+              <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path>
+              <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path>
+            </svg>
+            <span>EcoBuy Guide</span>
+          </a>
+          <p class="footer-tagline">Making sustainable shopping accessible for everyone.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="learn.html">Learn</a>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <a href="learn.html#tutorials">Tutorials</a>
+          <a href="learn.html#videos">Videos</a>
+          <a href="learn.html#tips">Eco Tips</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 EcoBuy Guide. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('active');
+    }
+
+    function handleSearch(event) {
+      event.preventDefault();
+      const query = document.getElementById('searchInput').value.trim();
+      if (query) {
+        window.location.href = 'products.html?search=' + encodeURIComponent(query);
+      }
+    }
+  </script>
+</body>
+</html>
